@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "jedi-academy-pc-toolkit",
+  "name": "Star Wars Jedi Knight: Jedi Academy Co-op Kit",
+  "system": "PC",
+  "edition": "USA v1.0",
+  "mode": "2-8 players complete missions together",
+  "requirements": "Star Wars Jedi Knight: Jedi Academy USA v1.0 ROM, PC emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/jedi-academy-pc-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
